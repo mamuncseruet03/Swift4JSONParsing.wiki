@@ -16,5 +16,6 @@ _`}`_
 
 ## Swift 4 Parsing code
 _`let jsonData = jsonString.data(using: .utf8)!`_
-_`let product = try! JSONDecoder().decode(Product.self, from: jsonData)`_
-_`dump(product)`_
+_`if let product = try? JSONDecoder().decode(Product.self, from: jsonData) {`_
+    _`dump(product)`_
+_`}`_
